@@ -1,0 +1,28 @@
+
+import './App.css'
+import Alpha from './components/Alpha';
+import Beta from './components/Beta';
+import { withBorder } from './hoc/withBorder';
+import { withCardLook } from './hoc/withCardLook'
+
+function App() {
+  
+  // const AlphaWithCardLook = withCardLook(Alpha);
+  // const BetaWithCardLook = withCardLook(Beta);
+
+  const AlphaWithBorder = withBorder(Alpha);
+  const BetaWithBorder = withBorder(Beta);
+
+
+  return (
+    <>
+      {/* <AlphaWithCardLook user="Web"/>
+      <BetaWithCardLook/> */}
+
+      <AlphaWithBorder/>
+      <BetaWithBorder/>
+    </>
+  )
+}
+
+export default App

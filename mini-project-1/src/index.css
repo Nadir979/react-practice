@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body{
+  background: rgb(25, 22, 22);
+  color: white;
+}

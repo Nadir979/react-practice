@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  color: #fff;
+  background-color: #000;
+}
+
+h1 {
+  font-size: 3.2em;
+  position: absolute;
+  top: 50vh;
+  left: 50vw;
+  transform: translate(-50%, -50%);
+  
+  text-decoration: underline;
+}
+

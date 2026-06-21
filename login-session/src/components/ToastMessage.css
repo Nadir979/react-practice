@@ -1,0 +1,25 @@
+.toast-custom{
+   border-radius: 12px;
+   font-size: 16px;
+   padding: 14px;
+   /* box-shadow: 2px 2px 3px 4px rgba(255, 255, 255, 0.966); */
+   box-shadow: 2px 6px 12px rgba(250, 247, 247, 0.795);
+   font-family: monospace;
+   color: white;
+}
+
+.Toastify__toast--success {
+  background: #2bef42;
+}
+
+.Toastify__toast--error {
+  background: #941e1e;
+}
+
+.Toastify__toast--info {
+  background-color: #007aff;
+}
+
+.Toastify__toast--warning {
+  background-color: #ff9500;
+}
